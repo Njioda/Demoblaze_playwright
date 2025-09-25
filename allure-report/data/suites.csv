@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6451","Créer et se connecter avec un nouvel utilisateur (dans un seul test)","webkit","Thu Sep 25 18:15:56 CEST 2025","passed","Thu Sep 25 18:16:02 CEST 2025","","Authentification.spec.ts","",""
+"","5749","Créer et se connecter avec un nouvel utilisateur (dans un seul test)","firefox","Thu Sep 25 18:15:56 CEST 2025","passed","Thu Sep 25 18:16:02 CEST 2025","","Authentification.spec.ts","",""
+"","11414","Créer et se connecter avec un nouvel utilisateur (dans un seul test)","chromium","Thu Sep 25 18:15:56 CEST 2025","passed","Thu Sep 25 18:16:07 CEST 2025","","Authentification.spec.ts","",""
